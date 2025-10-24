@@ -1,0 +1,11 @@
+# Deployment requirements for Google Cloud MCP Agent
+google-adk
+google-cloud-storage
+google-cloud-compute
+google-cloud-billing
+google-cloud-resource-manager
+google-cloud-iam
+google-cloud-logging
+google-cloud-monitoring
+pydantic
+httpx
